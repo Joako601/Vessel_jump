@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8j3yf4kruenp"
-path="res://.godot/imported/FONDOOO.webp-691446119b96213cafe4e6016a6574f4.ctex"
+uid="uid://c4h60f6m2cv3w"
+path="res://.godot/imported/fondo-mazmorra.png-be8fbe8b5b70fa3e9d5c4f7dac78931e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/images/ImagenesMenuJuego/FONDOOO.webp"
-dest_files=["res://.godot/imported/FONDOOO.webp-691446119b96213cafe4e6016a6574f4.ctex"]
+source_file="res://Assets/images/ImagenesMenuJuego/fondo-mazmorra.png"
+dest_files=["res://.godot/imported/fondo-mazmorra.png-be8fbe8b5b70fa3e9d5c4f7dac78931e.ctex"]
 
 [params]
 
