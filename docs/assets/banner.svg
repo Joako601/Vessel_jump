@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Vessel Jump: un juego 2D donde tú eres la máscara, hecho con Godot</title>
+  <desc id="d">Una máscara blanca con cuernos dorados salta frente a la luna, sobre unos pinchos, hacia un guardia armado.</desc>
+  <defs>
+    <clipPath id="marco"><rect width="1200" height="300" rx="24"/></clipPath>
+    <clipPath id="campo"><path d="M742 0H1200V300H664Z"/></clipPath>
+    <pattern id="trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><circle cx="4.5" cy="4.5" r="2.5" fill="#6A61B8"/></pattern>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mascara { transform-origin: 984px 118px; animation: flotar 4s ease-in-out infinite; }
+    @keyframes flotar { 0%, 100% { transform: translate(0, 0) rotate(0) } 50% { transform: translate(6px, -8px) rotate(-5deg) } }
+    @media (prefers-reduced-motion: reduce) { .mascara { animation: none } }
+  </style>
+
+  <g clip-path="url(#marco)">
+    <rect width="1200" height="300" fill="#111111"/>
+    <path d="M742 0H1200V300H664Z" fill="#4B3FA0"/>
+    <g clip-path="url(#campo)">
+      <rect x="640" width="560" height="300" fill="#4B3FA0"/>
+      <g fill="none" stroke="#3C3187" stroke-width="4"><path d="M760 30h60v26h-60z"/><path d="M1130 60h58v26h-58z"/><path d="M700 120h50v26h-50z"/><path d="M1096 196h64v26h-64z"/><path d="M1010 24h56v26h-56z"/><path d="M790 196h46v26h-46z"/></g>
+      <!-- Luna -->
+      <circle cx="1020" cy="126" r="118" fill="#8E86DD"/><circle cx="1020" cy="126" r="98" fill="#F4EFCF"/>
+      <g fill="#DDD5A8"><circle cx="1082" cy="86" r="13"/><circle cx="1096" cy="142" r="8"/><circle cx="952" cy="186" r="9"/></g>
+      <!-- Suelo, pinchos y plataforma -->
+      <path fill="#B9B4E6" d="M836 262L849 222L862 262Z"/><path fill="#7B74BF" d="M849 222L862 262H851Z"/><path fill="#B9B4E6" d="M863 262L876 222L889 262Z"/><path fill="#7B74BF" d="M876 222L889 262H878Z"/><path fill="#B9B4E6" d="M890 262L903 222L916 262Z"/><path fill="#7B74BF" d="M903 222L916 262H905Z"/><path fill="#B9B4E6" d="M917 262L930 222L943 262Z"/><path fill="#7B74BF" d="M930 222L943 262H932Z"/><path fill="#B9B4E6" d="M944 262L957 222L970 262Z"/><path fill="#7B74BF" d="M957 222L970 262H959Z"/><path fill="#B9B4E6" d="M971 262L984 222L997 262Z"/><path fill="#7B74BF" d="M984 222L997 262H986Z"/><path fill="#B9B4E6" d="M998 262L1011 222L1024 262Z"/><path fill="#7B74BF" d="M1011 222L1024 262H1013Z"/>
+      <path fill="#2A2166" d="M640 262H1200V300H640Z"/><path fill="#7469CF" d="M640 260H1200V269H640Z"/><path stroke="#1D164B" stroke-width="3" d="M720 270V300M800 270V300M880 270V300M960 270V300M1040 270V300M1120 270V300"/>
+      <path fill="#2A2166" d="M1096 232H1200V262H1096Z"/><path fill="#8E83E6" d="M1090 226H1200V237H1090Z"/>
+      <!-- Guardia -->
+      <g transform="translate(1146 226)"><path fill="#17122F" d="M-20 0L-14 -40H18L24 0H8L2 -22L-6 0Z"/><path fill="#17122F" d="M-20 -84H20L24 -38H-18Z"/><path fill="#2E2752" d="M-20 -84H-6L-6 -38H-18Z"/><path fill="#17122F" d="M-18 -112C-18 -128 20 -128 20 -112V-86H-14Z"/><path fill="#FF5A3C" d="M-20 -108H4V-100H-20Z"/><path fill="#17122F" d="M-62 -72H6V-60H-62Z"/><path fill="#4A4180" d="M-62 -72H6V-68H-62Z"/><path fill="#17122F" d="M-30 -60H-20V-46H-30Z"/></g>
+      <!-- Trayectoria -->
+      <g fill="#FFFFFF" opacity=".9"><circle cx="748" cy="262" r="3.0"/><circle cx="773" cy="232" r="3.4"/><circle cx="798" cy="203" r="3.7"/><circle cx="823" cy="176" r="4.0"/><circle cx="848" cy="151" r="4.4"/><circle cx="873" cy="130" r="4.8"/><circle cx="898" cy="113" r="5.1"/><circle cx="923" cy="101" r="5.4"/><circle cx="948" cy="94" r="5.8"/></g>
+      <!-- Mascara -->
+      <g class="mascara"><g transform="translate(984 118) rotate(14)">
+        <path fill="url(#trama)" d="M-40 -50H70V70H-20Z" opacity=".6"/>
+        <path fill="#E3A51E" d="M-46 -34C-72 -48 -74 -78 -62 -92C-58 -70 -44 -62 -24 -56Z"/><path fill="#FFD35A" d="M-46 -34C-66 -48 -70 -72 -62 -92C-62 -70 -50 -58 -34 -52Z"/>
+        <path fill="#C98A10" d="M46 -34C72 -48 74 -78 62 -92C58 -70 44 -62 24 -56Z"/><path fill="#E3A51E" d="M46 -34C60 -46 66 -66 62 -92C56 -70 44 -62 24 -56Z"/>
+        <path fill="#FBF8F0" d="M-54 -30C-50 -66 50 -66 54 -30C58 8 46 40 24 62L0 74L-24 62C-46 40 -58 8 -54 -30Z"/>
+        <path fill="#CFC9DA" d="M54 -30C58 8 46 40 24 62L0 74V60C26 48 40 8 36 -50C46 -46 53 -40 54 -30Z"/>
+        <path fill="#E3A51E" d="M-14 -57H14L0 -30Z"/><path fill="#FFD35A" d="M-14 -57H0V-30Z"/>
+        <path fill="#17122F" d="M-46 -24L-8 -6C-10 12 -40 14 -46 -24ZM46 -24L8 -6C10 12 40 14 46 -24Z"/><path fill="#F0372B" d="M-36 -13L-13 -3C-17 6 -32 6 -36 -13ZM36 -13L13 -3C17 6 32 6 36 -13Z"/>
+        <path fill="#17122F" d="M-7 14L0 6L7 14L0 18Z"/>
+        <path fill="#17122F" d="M-32 24H32C30 46 16 58 0 58C-16 58 -30 46 -32 24Z"/><path fill="#FBF8F0" d="M-26 24H-14L-20 38ZM14 24H26L20 38ZM-10 57L-4 46L2 58Z"/>
+      </g></g>
+    </g>
+
+    <text x="60" y="112" font-size="82" font-weight="800" letter-spacing="-3" fill="#F5F5F7">Vessel</text>
+    <text x="60" y="192" font-size="82" font-weight="800" letter-spacing="-3" fill="#A9A0FF">Jump</text>
+    <text x="63" y="248" font-size="34" fill="#A1A1A6">Tú eres la máscara</text>
+  </g>
+</svg>
