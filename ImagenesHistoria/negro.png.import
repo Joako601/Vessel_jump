@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bf34modvjr2l1"
-path="res://.godot/imported/pure-black-colour-full-260nw-2564428349.webp-104c7c5737c59c45ab43b6b97b0e1f38.ctex"
+uid="uid://cf2srcgsb0bqy"
+path="res://.godot/imported/negro.png-d1f090457623813ba9f9339a895733dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ImagenesHistoria/pure-black-colour-full-260nw-2564428349.webp"
-dest_files=["res://.godot/imported/pure-black-colour-full-260nw-2564428349.webp-104c7c5737c59c45ab43b6b97b0e1f38.ctex"]
+source_file="res://ImagenesHistoria/negro.png"
+dest_files=["res://.godot/imported/negro.png-d1f090457623813ba9f9339a895733dd.ctex"]
 
 [params]
 

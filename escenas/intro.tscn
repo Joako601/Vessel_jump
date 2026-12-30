@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7l6pnugudc44"]
 
-[ext_resource type="Texture2D" uid="uid://bf34modvjr2l1" path="res://ImagenesHistoria/pure-black-colour-full-260nw-2564428349.webp" id="1_78bx0"]
+[ext_resource type="Texture2D" uid="uid://cf2srcgsb0bqy" path="res://ImagenesHistoria/negro.png" id="1_78bx0"]
 [ext_resource type="Texture2D" uid="uid://b2ave6qs7vpvo" path="res://ImagenesHistoria/INTRO.jpeg" id="1_f8vwp"]
 [ext_resource type="Script" uid="uid://b7a2rgpn5kd11" path="res://escenas/intro.gd" id="1_xwtud"]
 
@@ -8,12 +8,12 @@
 position = Vector2(1776, 359)
 script = ExtResource("1_xwtud")
 
-[node name="PureBlackColourFull260Nw2564428349" type="Sprite2D" parent="." unique_id=2037793580]
+[node name="Negro1" type="Sprite2D" parent="." unique_id=2037793580]
 position = Vector2(-535, 58.75001)
 scale = Vector2(0.88095236, 2.9017856)
 texture = ExtResource("1_78bx0")
 
-[node name="PureBlackColourFull260Nw2564428350" type="Sprite2D" parent="." unique_id=1440649616]
+[node name="Negro2" type="Sprite2D" parent="." unique_id=1440649616]
 position = Vector2(557, 66.554474)
 scale = Vector2(0.77607703, 3.1246107)
 texture = ExtResource("1_78bx0")
